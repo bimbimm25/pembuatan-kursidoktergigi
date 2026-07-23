@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DentalEquip Manufacture - Produsen Kursi Gigi Profesional</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<!-- Padding top diubah ke pt-20 untuk mengimbangi navbar yang lebih tinggi -->
+<body class="bg-gray-50 text-gray-800 font-sans pt-20 overflow-x-hidden">
+
+    <!-- Navigasi (Dengan Efek Glassmorphism & Lebih Lebar) -->
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Tinggi navbar diubah menjadi h-20 -->
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center" data-aos="fade-down" data-aos-duration="800">
+                    <i class="fa-solid fa-tooth text-medical text-3xl mr-3"></i>
+                    <span class="font-bold text-2xl tracking-tight text-gray-900">DentalEquip</span>
+                </div>
+                
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex items-center space-x-8" data-aos="fade-down" data-aos-duration="800" data-aos-delay="100">
+                    <a href="#beranda" class="text-gray-600 hover:text-medical transition-colors duration-300 font-medium">Beranda</a>
+                    <a href="#produk" class="text-gray-600 hover:text-medical transition-colors duration-300 font-medium">Produk</a>
+                    <a href="#keunggulan" class="text-gray-600 hover:text-medical transition-colors duration-300 font-medium">Keunggulan</a>
+                    <a href="https://wa.me/6282232668881?text=Halo%20DentalEquip,%20saya%20ingin%20bertanya%20seputar%20pembuatan%20peralatan%20kursi%20gigi." target="_blank" class="bg-medical text-white px-6 py-3 rounded shadow-md hover:shadow-lg transform hover:-translate-y-0.5 transition-all duration-300 flex items-center font-medium">
+                        <i class="fa-brands fa-whatsapp mr-2 text-xl"></i> Hubungi Kami
+                    </a>
+                </div>
+                
+                <!-- Tombol Menu Mobile (Hamburger) -->
+                <div class="md:hidden flex items-center" data-aos="fade-down" data-aos-duration="800">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-medical focus:outline-none transition-colors duration-300 p-2">
+                        <i id="hamburger-icon" class="fa-solid fa-bars text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-md border-t border-gray-100 shadow-xl absolute w-full transition-all duration-300">
+            <div class="px-4 pt-4 pb-6 space-y-2">
+                <a href="#beranda" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:text-medical hover:bg-blue-50 transition-colors">Beranda</a>
+                <a href="#produk" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:text-medical hover:bg-blue-50 transition-colors">Produk</a>
+                <a href="#keunggulan" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:text-medical hover:bg-blue-50 transition-colors">Keunggulan</a>
+                <div class="pt-4 pb-2">
+                    <a href="https://wa.me/6282232668881?text=Halo%20DentalEquip,%20saya%20ingin%20bertanya%20seputar%20pembuatan%20peralatan%20kursi%20gigi." target="_blank" class="w-full flex items-center justify-center bg-medical text-white px-5 py-3.5 rounded-lg shadow-md font-medium hover:bg-blue-700 transition-colors">
+                        <i class="fa-brands fa-whatsapp mr-2 text-xl"></i> Hubungi Kami
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bagian Hero / Header Utama -->
+    <section id="beranda" class="bg-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-blue-50 opacity-50 blur-3xl -z-10"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 flex flex-col lg:flex-row items-center lg:min-h-[calc(100vh-5rem)]">
+            <div class="lg:w-1/2 lg:pr-12" data-aos="fade-right" data-aos-duration="1000">
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-5 lg:mb-6">
+                    Solusi Ergonomis untuk <span class="text-medical">Praktik Dokter Gigi</span> Anda
+                </h1>
+                <p class="text-base lg:text-lg text-gray-600 mb-7 lg:mb-8 leading-relaxed max-w-xl">
+                    Kami memproduksi unit kursi dokter gigi berkualitas tinggi dengan teknologi terkini, dirancang untuk kenyamanan pasien dan efisiensi kerja operator.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#produk" class="group text-center bg-medical text-white font-semibold px-6 py-3.5 rounded shadow-lg hover:shadow-xl hover:bg-blue-700 transform hover:-translate-y-1 transition-all duration-300">
+                        <i class="fa-solid fa-box-open mr-2 group-hover:scale-110 transition-transform duration-300 inline-block"></i> Lihat Produk
+                    </a>
+                    <a href="https://wa.me/6282232668881?text=Halo%20DentalEquip,%20saya%20tertarik%20untuk%20konsultasi%20gratis%20mengenai%20pemesanan%20kursi%20gigi." target="_blank" class="group text-center bg-gray-100 hover:bg-gray-200 text-gray-800 font-semibold px-6 py-3.5 rounded shadow hover:shadow-md transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center">
+                        <i class="fa-brands fa-whatsapp text-green-600 text-xl mr-2 group-hover:scale-110 transition-transform duration-300"></i> Konsultasi WA
+                    </a>
+                </div>
+            </div>
+            
+            <div class="lg:w-1/2 mt-12 lg:mt-0 w-full" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="group bg-gray-100 rounded-2xl shadow-xl h-64 md:h-80 lg:h-[26rem] w-full flex items-center justify-center overflow-hidden border border-gray-200 relative transition-all duration-500 hover:shadow-2xl">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-gray-200 to-gray-50 opacity-50 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <i class="fa-solid fa-chair text-6xl lg:text-7xl text-gray-400 group-hover:scale-110 group-hover:text-medical transition-all duration-500 relative z-10"></i>
+                    <span class="ml-4 text-gray-500 font-medium relative z-10">[Gambar Kursi Gigi Anda]</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Keunggulan -->
+    <section id="keunggulan" class="bg-gray-50 py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900">Mengapa Memilih Produk Kami?</h2>
+                <div class="mt-4 w-20 h-1.5 bg-medical mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group bg-white p-10 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-xl transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-blue-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-medical transition-colors duration-300">
+                        <i class="fa-solid fa-microscope text-medical text-3xl group-hover:text-white group-hover:rotate-12 transition-all duration-300"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Teknologi Presisi</h3>
+                    <p class="text-gray-600 leading-relaxed">Material tangguh dan permesinan presisi memastikan kursi tahan lama untuk pemakaian jangka panjang dengan akurasi tinggi.</p>
+                </div>
+
+                <div class="group bg-white p-10 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-xl transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-blue-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-medical transition-colors duration-300">
+                        <i class="fa-solid fa-person-rays text-medical text-3xl group-hover:text-white group-hover:scale-110 transition-all duration-300"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Desain Ergonomis</h3>
+                    <p class="text-gray-600 leading-relaxed">Mendukung postur tubuh dokter gigi yang optimal, mengurangi secara signifikan kelelahan selama prosedur yang panjang.</p>
+                </div>
+
+                <div class="group bg-white p-10 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-xl transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-20 h-20 bg-blue-50 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-medical transition-colors duration-300">
+                        <i class="fa-solid fa-shield-halved text-medical text-3xl group-hover:text-white group-hover:-rotate-12 transition-all duration-300"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Garansi Resmi</h3>
+                    <p class="text-gray-600 leading-relaxed">Dukungan purna jual terbaik dengan ketersediaan suku cadang dan teknisi ahli yang siap sedia diterjunkan ke lapangan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Spesifikasi Singkat / Produk -->
+    <section id="produk" class="bg-white py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900">Seri Premium Kami</h2>
+                <div class="mt-4 w-20 h-1.5 bg-medical mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 hover:shadow-2xl transition-shadow duration-500" data-aos="fade-up" data-aos-delay="150">
+                <div class="md:w-1/2 bg-gray-100 flex items-center justify-center min-h-[350px] relative overflow-hidden group">
+                    <div class="absolute inset-0 bg-gray-200 transform group-hover:scale-105 transition-transform duration-700"></div>
+                    <i class="fa-solid fa-couch text-6xl text-gray-400 relative z-10"></i>
+                    <span class="ml-4 text-gray-500 font-medium relative z-10">[Gambar Produk Seri Premium]</span>
+                </div>
+                
+                <div class="md:w-1/2 p-10 md:p-14 flex flex-col justify-center bg-gray-50">
+                    <div class="uppercase tracking-wider text-sm font-semibold text-medical mb-2">Best Seller</div>
+                    <h3 class="text-3xl font-bold text-gray-900 mb-6">Dental Chair Model X-Pro</h3>
+                    <ul class="space-y-5 mb-10">
+                        <li class="flex items-start group">
+                            <div class="bg-green-100 rounded-full p-1 mr-4 group-hover:bg-green-200 transition-colors">
+                                <i class="fa-solid fa-check text-green-600 text-sm w-4 h-4 flex items-center justify-center"></i>
+                            </div>
+                            <span class="text-gray-700">Sistem hidrolik motorik halus dan tanpa suara.</span>
+                        </li>
+                        <li class="flex items-start group">
+                            <div class="bg-green-100 rounded-full p-1 mr-4 group-hover:bg-green-200 transition-colors">
+                                <i class="fa-solid fa-check text-green-600 text-sm w-4 h-4 flex items-center justify-center"></i>
+                            </div>
+                            <span class="text-gray-700">Lampu operasi LED pintar dengan sensor tanpa sentuh.</span>
+                        </li>
+                        <li class="flex items-start group">
+                            <div class="bg-green-100 rounded-full p-1 mr-4 group-hover:bg-green-200 transition-colors">
+                                <i class="fa-solid fa-check text-green-600 text-sm w-4 h-4 flex items-center justify-center"></i>
+                            </div>
+                            <span class="text-gray-700">Bantalan kulit sintetis medis anti-bakteri grade A+.</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="https://wa.me/6282232668881?text=Halo%20DentalEquip,%20saya%20tertarik%20dengan%20Dental%20Chair%20Model%20X-Pro%20dan%20ingin%20melakukan%20pembelian%20/%20meminta%20penawaran%20harga." target="_blank" class="group inline-flex items-center justify-center bg-medical text-white font-semibold px-8 py-3.5 rounded shadow-lg hover:shadow-xl hover:bg-blue-700 transform hover:-translate-y-1 transition-all duration-300 w-max">
+                        <i class="fa-brands fa-whatsapp text-2xl mr-3 group-hover:scale-110 transition-transform duration-300"></i> Beli Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Kontak -->
+    <footer id="kontak" class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 border-b border-gray-700 pb-12 mb-8" data-aos="fade-in" data-aos-duration="1000">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <i class="fa-solid fa-tooth text-medical text-3xl mr-3"></i>
+                        <span class="font-bold text-2xl tracking-tight">DentalEquip</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 leading-relaxed max-w-md">
+                        Mitra terpercaya untuk pengadaan infrastruktur klinik gigi Anda. Pabrikasi lokal dengan standar internasional yang didesain untuk para profesional.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6 border-b border-gray-700 pb-3 inline-block">Informasi Kontak</h4>
+                    <ul class="space-y-5 mt-2">
+                        <li class="flex items-center group cursor-pointer">
+                            <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center mr-4 group-hover:bg-medical transition-colors duration-300">
+                                <i class="fa-solid fa-location-dot text-gray-300 group-hover:text-white transition-colors duration-300"></i>
+                            </div>
+                            <span class="text-gray-300 group-hover:text-white transition-colors">Kawasan Industri, Jakarta</span>
+                        </li>
+                        <li class="flex items-center group cursor-pointer">
+                            <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center mr-4 group-hover:bg-green-600 transition-colors duration-300">
+                                <i class="fa-brands fa-whatsapp text-gray-300 group-hover:text-white transition-colors duration-300 text-lg"></i>
+                            </div>
+                            <a href="https://wa.me/6282232668881" target="_blank" class="text-gray-300 group-hover:text-white transition-colors font-medium">+62 822-3266-8881</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="text-center text-gray-500 text-sm">
+                <p>&copy; 2026 DentalEquip Manufacture. Hak Cipta Dilindungi Undang-Undang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Animation Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

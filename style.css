@@ -1,0 +1,33 @@
+.text-medical {
+    color: #0284c7;
+}
+
+.bg-medical {
+    background-color: #0284c7;
+}
+
+.hover-bg-medical:hover {
+    background-color: #0369a1;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Kustomisasi scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #0284c7;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #0369a1;
+}
